@@ -23,7 +23,7 @@ pipeline {
                 credentialsId: 'tomcat', 
                 path: '', 
                 url: 'http://54.164.82.41:8090/')], 
-                contextPath: 'pipeline-job', 
+                contextPath: 'pipeline-SCM', 
                 war: '**/*.war'
             }
         }
