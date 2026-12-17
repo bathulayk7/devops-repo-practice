@@ -22,7 +22,7 @@ pipeline {
                 deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
                 credentialsId: 'tomcat', 
                 path: '', 
-                url: 'http://52.91.3.64:8090/')], 
+                url: 'http://98.80.6.163:8090/')], 
                 contextPath: 'pipeline-SCM', 
                 war: '**/*.war'
             }
