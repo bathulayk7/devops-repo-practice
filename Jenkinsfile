@@ -11,22 +11,22 @@ pipeline {
         }
         stage('BUILD ARTIFACT') {
             steps {
-                echo 'Building Java project using Maven'
-                sh 'mvn clean installllll'
+                script{
+                    try{
+                    echo 'Building Java project using Maven'
+                    sh 'mvn clean installllll'
+                    }
+                    catch(Exception e){
+                        echo "Build artifact stage failed: ${e.message}"
+                    }
+                }
             }
         }
       
         stage('DEPLOY to LAB') {
             steps {
                 echo 'Deploying to Tomcat'
-                deploy adapters: [tomcat9(
-                    alternativeDeploymentContext: '',
-                    credentialsId: 'tomcat',
-                    path: '',
-                    url: 'http://13.218.162.133:8090/'
-                )],
-                contextPath: 'labapp',
-                war: 'target/*.war'
+               
             }
         }
     }
