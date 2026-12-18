@@ -63,7 +63,7 @@
 </head>
 <body>
   <header>
-    <div class="logo">Bathula YK - DevOps - Gitub Webhooks over</div>
+    <div class="logo">Bathula YK - DevOps - Gitub Webhooks ok</div>
     <nav>
       <a href="#tools">Tools</a>
       <a href="#pipeline">Pipeline</a>
