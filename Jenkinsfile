@@ -24,7 +24,7 @@ pipeline {
                             alternativeDeploymentContext: '',
                             credentialsId: 'tomcat',
                             path: '',
-                            url: 'http://3.89.113.149:8090/'
+                            url: 'http://13.218.162.133:8090/'
                         )],
                         contextPath: 'labapp',
                         war: 'target/*.war'
@@ -37,7 +37,7 @@ pipeline {
                             alternativeDeploymentContext: '',
                             credentialsId: 'tomcat',
                             path: '',
-                            url: 'http://3.89.113.149:8090/'
+                            url: 'http://13.218.162.133:8090/'
                         )],
                         contextPath: 'sboxapp',
                         war: 'target/*.war'
@@ -50,7 +50,7 @@ pipeline {
                             alternativeDeploymentContext: '',
                             credentialsId: 'tomcat',
                             path: '',
-                            url: 'http://3.89.113.149:8090/'
+                            url: 'http://13.218.162.133:8090/'
                         )],
                         contextPath: 'uat',
                         war: 'target/*.war'
