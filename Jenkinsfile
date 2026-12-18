@@ -12,7 +12,7 @@ pipeline {
         stage('BUILD ARTIFACT') {
             steps {
                 echo 'Building Java project using Maven'
-                sh 'mvn clean package'
+                sh 'mvn clean install'
             }
         }
         stage('DEPLOY') {
