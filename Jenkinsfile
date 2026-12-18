@@ -18,6 +18,7 @@ pipeline {
                     }
                     catch(Exception e){
                         echo "Build artifact stage failed: ${e.message}"
+                        currentBuild.result = 'UNSTABLE'
                     }
                 }
             }
