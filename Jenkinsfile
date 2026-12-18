@@ -22,7 +22,7 @@ pipeline {
                     alternativeDeploymentContext: '',
                     credentialsId: 'tomcat',
                     path: '',
-                    url: 'http://54.221.50.205:8090/'
+                    url: 'http://3.89.113.149:8090/'
                 )],
                 contextPath: 'distributor',
                 war: 'target/*.war'
