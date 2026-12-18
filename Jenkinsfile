@@ -15,7 +15,7 @@ pipeline {
                 sh 'mvn clean install'
             }
         }
-        stage('DEPLOY') {
+        stage('DEPLOY to LAB') {
             steps {
                 echo 'Deploying to Tomcat'
                 deploy adapters: [tomcat9(
@@ -24,7 +24,33 @@ pipeline {
                     path: '',
                     url: 'http://3.89.113.149:8090/'
                 )],
-                contextPath: 'distributor',
+                contextPath: 'labapp',
+                war: 'target/*.war'
+            }
+        }
+        stage('DEPLOY to SBOX') {
+            steps {
+                echo 'Deploying to Tomcat'
+                deploy adapters: [tomcat9(
+                    alternativeDeploymentContext: '',
+                    credentialsId: 'tomcat',
+                    path: '',
+                    url: 'http://3.89.113.149:8090/'
+                )],
+                contextPath: 'sboxapp',
+                war: 'target/*.war'
+            }
+        }
+        stage('DEPLOY to UAT') {
+            steps {
+                echo 'Deploying to Tomcat'
+                deploy adapters: [tomcat9(
+                    alternativeDeploymentContext: '',
+                    credentialsId: 'tomcat',
+                    path: '',
+                    url: 'http://3.89.113.149:8090/'
+                )],
+                contextPath: 'uat',
                 war: 'target/*.war'
             }
         }
